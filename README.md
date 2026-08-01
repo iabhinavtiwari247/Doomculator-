@@ -9,8 +9,7 @@ It also computes **date differences**, useful for aptitude exams like **CAT**, *
 
 ---
 
-Website : https://690f90d4830685bdc68ebb95--musical-moonbeam-67498d.netlify.app/
-
+Website : https://doomculator.netlify.app/
 
 
 
